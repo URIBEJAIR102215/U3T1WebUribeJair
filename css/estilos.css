@@ -1,0 +1,298 @@
+/* ==========================================================================
+   ESTILOS.CSS
+   Estilos generales del sitio, organizados por sección.
+   Enfoque MOBILE FIRST: los estilos base son para pantallas pequeñas
+   y se amplían con @media (min-width: ...) para tablet y escritorio.
+   ========================================================================== */
+
+/* ---------- Estilos generales ---------- */
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 90px; /* evita que el header fijo tape las secciones al navegar */
+}
+
+body {
+    font-family: var(--fuente-cuerpo);
+    color: var(--color-texto-principal);
+    background-color: var(--color-crema);
+    margin: 0;
+    overflow-x: hidden; /* refuerzo anti-desbordamiento horizontal */
+}
+
+h1, h2, h3 {
+    font-family: var(--fuente-titulos);
+    color: var(--color-verde-profundo);
+    line-height: 1.2;
+    font-weight: 600;
+}
+
+h1 {
+    font-size: 2rem;
+}
+
+h2 {
+    font-size: 1.7rem;
+    margin-bottom: 1rem;
+}
+
+h3 {
+    font-size: 1.15rem;
+}
+
+p {
+    line-height: 1.65;
+}
+
+a {
+    text-decoration: none;
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+    display: block;
+}
+
+.eyebrow {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    font-size: 0.8rem;
+    font-weight: 800;
+    color: var(--color-cacao);
+    margin-bottom: 0.75rem;
+}
+
+.lead-text {
+    color: var(--color-texto-suave);
+    font-size: 1.02rem;
+}
+
+.texto-limitado {
+    max-width: 640px;
+}
+
+section {
+    padding-block: var(--espacio-seccion);
+}
+
+/* ---------- Encabezado ---------- */
+.cabecera-sitio {
+    background-color: rgba(237, 240, 232, 0.94);
+    backdrop-filter: blur(6px);
+    position: sticky;
+    top: 0;
+    z-index: 1030;
+    border-bottom: 1px solid rgba(78, 105, 91, 0.15);
+}
+
+.navbar {
+    padding-block: 0.65rem;
+}
+
+.marca-nombre {
+    font-family: var(--fuente-titulos);
+    font-weight: 700;
+    font-size: 1.25rem;
+    color: var(--color-verde-profundo);
+}
+
+.marca-amp {
+    color: var(--color-cacao);
+}
+
+.nav-link {
+    color: var(--color-texto-principal);
+    font-weight: 600;
+}
+
+.nav-link:hover,
+.nav-link:focus {
+    color: var(--color-cacao);
+}
+
+/* ---------- Hero ---------- */
+.seccion-hero {
+    padding-block: 2.5rem;
+    background: linear-gradient(180deg, var(--color-crema) 0%, var(--color-verde-frio) 100%);
+}
+
+.seccion-hero h1 {
+    margin-bottom: 1rem;
+}
+
+.imagen-hero {
+    box-shadow: var(--sombra-media);
+}
+
+/* ---------- Nosotros ---------- */
+.seccion-nosotros {
+    background-color: var(--color-crema);
+}
+
+.tarjetas-nosotros .tarjeta-mini {
+    background-color: #ffffff;
+    border-radius: var(--radio-tarjeta);
+    padding: 1.25rem;
+    height: 100%;
+    box-shadow: var(--sombra-suave);
+    border-top: 4px solid var(--color-verde-frio);
+}
+
+.tarjeta-mini i {
+    font-size: 1.6rem;
+    color: var(--color-cacao);
+}
+
+.tarjeta-mini h3 {
+    margin-block: 0.6rem 0.4rem;
+    font-size: 1.05rem;
+}
+
+.tarjeta-mini p {
+    color: var(--color-texto-suave);
+    font-size: 0.92rem;
+    margin: 0;
+}
+
+/* ---------- Servicios ---------- */
+.seccion-servicios {
+    background-color: var(--color-azul-grisaceo);
+}
+
+/* ---------- Catálogo / indicadores ---------- */
+.seccion-catalogo {
+    background-color: var(--color-crema);
+}
+
+.fila-indicadores {
+    border-top: 1px solid rgba(78, 105, 91, 0.2);
+    padding-top: 2.5rem;
+}
+
+/* ---------- Testimonios ---------- */
+.seccion-testimonios {
+    background-color: var(--color-verde-frio);
+}
+
+/* ---------- Contacto ---------- */
+.seccion-contacto {
+    background-color: var(--color-crema);
+}
+
+.lista-contacto-rapido li {
+    display: flex;
+    align-items: flex-start;
+    gap: 0.6rem;
+    margin-bottom: 0.85rem;
+    color: var(--color-texto-suave);
+}
+
+.lista-contacto-rapido i {
+    color: var(--color-cacao);
+    margin-top: 0.2rem;
+}
+
+.nota-formulario {
+    font-size: 0.82rem;
+    color: var(--color-texto-suave);
+}
+
+/* ---------- Pie de página ---------- */
+.pie-sitio {
+    background-color: var(--color-verde-profundo);
+    color: var(--color-crema);
+    padding-block: 3rem 1.5rem;
+}
+
+.pie-sitio h3 {
+    color: var(--color-crema);
+    font-size: 1.05rem;
+    margin-bottom: 0.8rem;
+}
+
+.pie-sitio p {
+    color: rgba(237, 240, 232, 0.85);
+    font-size: 0.92rem;
+}
+
+.marca-nombre-footer {
+    font-family: var(--fuente-titulos);
+    font-weight: 700;
+    font-size: 1.15rem;
+}
+
+.pie-lista li {
+    display: flex;
+    align-items: flex-start;
+    gap: 0.5rem;
+    margin-bottom: 0.5rem;
+    font-size: 0.92rem;
+    color: rgba(237, 240, 232, 0.85);
+}
+
+.pie-redes a {
+    color: var(--color-crema);
+}
+
+.pie-redes a:hover {
+    color: var(--color-cacao);
+}
+
+.pie-linea {
+    border-color: rgba(237, 240, 232, 0.25);
+    margin-block: 1.5rem 1rem;
+}
+
+.pie-derechos {
+    font-size: 0.82rem;
+    color: rgba(237, 240, 232, 0.7);
+}
+
+/* ==========================================================================
+   MEDIA QUERIES – mobile first: se agrega complejidad a medida que
+   crece el ancho de pantalla.
+   ========================================================================== */
+
+/* Tablets: 768px en adelante */
+@media (min-width: 768px) {
+    h1 {
+        font-size: 2.6rem;
+    }
+
+    h2 {
+        font-size: 2rem;
+    }
+
+    .seccion-hero {
+        padding-block: 4rem;
+    }
+}
+
+/* Escritorio: 992px en adelante */
+@media (min-width: 992px) {
+    :root {
+        --espacio-seccion: 5rem;
+    }
+
+    h1 {
+        font-size: 3.1rem;
+    }
+
+    .seccion-hero {
+        padding-block: 5rem;
+    }
+}
+
+/* Pantallas grandes: 1366px en adelante (ajustes finos) */
+@media (min-width: 1366px) {
+    .texto-limitado {
+        max-width: 720px;
+    }
+}

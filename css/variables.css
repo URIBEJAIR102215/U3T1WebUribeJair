@@ -1,0 +1,36 @@
+/* ==========================================================================
+   VARIABLES.CSS
+   Variables globales de color, tipografía y espaciado del proyecto.
+   Aquí se concentra toda la paleta para no repetir códigos hexadecimales
+   sueltos en el resto de los archivos CSS.
+   ========================================================================== */
+
+:root {
+    /* Paleta asignada al proyecto */
+    --color-verde-frio: #BFD5C3;
+    --color-azul-grisaceo: #C2D5DF;
+    --color-crema: #EDF0E8;
+    --color-verde-profundo: #4E695B;
+
+    /* Colores de apoyo, derivados del tema (cacao / café) para dar contraste
+       a botones y acentos sin salirse de la identidad visual asignada */
+    --color-cacao: #8C5A3C;
+    --color-cacao-oscuro: #5E3E2A;
+
+    /* Texto */
+    --color-texto-principal: #2C3A34;
+    --color-texto-claro: #FFFFFF;
+    --color-texto-suave: #55645D;
+
+    /* Tipografía */
+    --fuente-titulos: "Fraunces", "Georgia", serif;
+    --fuente-cuerpo: "Mulish", "Segoe UI", sans-serif;
+
+    /* Radios y sombras reutilizables */
+    --radio-tarjeta: 18px;
+    --sombra-suave: 0 10px 30px rgba(78, 105, 91, 0.12);
+    --sombra-media: 0 16px 40px rgba(78, 105, 91, 0.18);
+
+    /* Espaciado entre secciones (mobile first, se ajusta en media queries) */
+    --espacio-seccion: 3.5rem;
+}
